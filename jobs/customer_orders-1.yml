@@ -1,0 +1,6 @@
+excludeSelector: ""
+fileVersion: 1
+id: "1"
+includeSelector: "+{ location: MART name: CUSTOMER_ORDERS }"
+name: customer_orders
+type: Job
