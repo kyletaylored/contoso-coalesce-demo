@@ -1,0 +1,14 @@
+fileVersion: 1
+id: "2"
+mappingDefinitions:
+  MART:
+    database: CONTOSO_DW
+    schema: MART
+  RAW:
+    database: CONTOSO_DW
+    schema: RAW
+  STAGING:
+    database: CONTOSO_DW
+    schema: STAGING
+name: Dev
+type: Environment
